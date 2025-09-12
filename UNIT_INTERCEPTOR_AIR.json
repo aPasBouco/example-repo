@@ -1,0 +1,102 @@
+{
+  "analyse_complete": {
+    "section_1": {
+      "titre": "Identification et rôle",
+      "identification_et_role": {
+        "id_designation": "Intercepteur Lourd / Chasseur de supériorité spatiale de classe 'Corvus'",
+        "faction_organisation": "Coalition Stellaire des Hélios",
+        "branche_de_service": "Force Aérienne & Spatiale, Flotte d'Interception Rapide",
+        "categorie_vecteur": "Vaisseau d'Interception, Chasseur Lourd, Chasseur Lourd de Supériorité Spatiale",
+        "periode_de_service": "Actif depuis 2475, avec plusieurs modernisations"
+      },
+      "roles": {
+        "role_strategique_principal": "Assurer la supériorité spatiale sur une zone d'opération, chasser les bombardiers et les vaisseaux de classe moyenne de l'ennemi. Défense de flottes et d'infrastructures clés.",
+        "role_tactique_principal": "Intercepter et engager des cibles à grande vitesse, détruire des vaisseaux de soutien et d'escorte. Opérations de supériorité aérienne/spatiale.",
+        "doctrine_d_emploi": "Attaque frontale rapide et féroce, suivie d'une phase de poursuite et d'achèvement. Utilisation de la vitesse et de la puissance de feu pour des frappes chirurgicales.",
+        "resume_tactique": "Le Corvus excelle dans l'engagement rapide et la destruction d'unités de taille similaire ou plus grande. Il utilise sa vitesse pour se rapprocher de la cible, délivre une salve massive de dégâts avec ses canons principaux, puis manœuvre pour se repositionner ou poursuivre les survivants."
+      }
+    },
+    "section_2": {
+      "titre": "Spécifications Techniques",
+      "specifications_techniques": {
+        "poids": "Environ 150 tonnes métriques",
+        "dimensions": "Longueur : 28 m, Largeur : 19 m, Hauteur : 7 m",
+        "signature": "Signature thermique élevée due aux propulseurs, signature électromagnétique moyenne, signature radar faible grâce au blindage absorbant."
+      },
+      "propulsion": {
+        "type_de_propulsion": "Moteur principal à fusion compacte alimentant deux propulseurs à plasma et des propulseurs de manœuvre auxiliaires à gaz froid.",
+        "vitesse_maximale_croisiere": "Vitesse maximale : Mach 12 (atmosphère) / 0.7c (espace) | Vitesse de croisière : Mach 6 (atmosphère) / 0.2c (espace)",
+        "manoeuvrabilite": "Moyenne. Le Corvus n'est pas agile comme un chasseur léger mais ses propulseurs directionnels lui permettent des corrections de trajectoire rapides."
+      },
+      "autonomie": {
+        "autonomie_operationnelle": "36 heures d'opérations en continu",
+        "rayon_d_action_portee_operationnelle": "Environ 100 millions de km depuis une base ou un porte-vaisseau"
+      }
+    },
+    "section_3": {
+      "titre": "Systèmes de combat",
+      "systemes_de_combat": {
+        "armement_principal": {
+          "nom_type": "2 x Canons à plasma 'Tempête'",
+          "munitions_energie": "Énergie plasma à haute densité, alimentée par le réacteur principal",
+          "cadence_de_tir_vitesse_d_attaque": "Cadence de tir : 600 coups/minute par canon | Vitesse d'attaque : Salve continue ou tir précis.",
+          "portee_efficace": "Portée courte à moyenne (jusqu'à 1500 km)",
+          "cibles_privilegiees": "Chasseurs lourds, bombardiers, corvettes et vaisseaux de classe moyenne."
+        },
+        "armement_secondaire": {
+          "nom_type": "6 x Lanceurs de missiles 'Guêpe'",
+          "munitions_energie": "Missiles à tête chercheuse à fragmentation ou à fusion nucléaire",
+          "cadence_de_tir_vitesse_d_attaque": "Cadence de tir : 1 missile par seconde par lanceur | Vitesse d'attaque : Hypersonique.",
+          "portee_efficace": "Portée moyenne à longue (jusqu'à 5000 km)",
+          "cibles_privilegiees": "Chasseurs, cibles de haute valeur, et vaisseaux lents."
+        },
+        "capacites_speciales_offensives": "Champ de distorsion de masse local pour un tir plus précis. Possibilité de surcharger les canons pour un 'Super-tir' à usage unique par mission.",
+        "tactiques_d_attaque": "Utilisation du 'Super-tir' pour briser les boucliers ennemis, suivie d'une rafale de canons principaux pour la destruction. Lancement de missiles à longue distance pour initier le combat."
+      },
+      "systemes_defensifs": {
+        "integrite_structurelle_points_de_vie": "Élevée pour sa catégorie. L'unité peut encaisser de lourds dégâts avant de subir des pannes critiques.",
+        "type_de_blindage": "Blindage composite en alliage de titane et de céramique, avec des couches ablatives.",
+        "resistances_specifiques": "Forte résistance aux tirs d'énergie et aux tirs de railgun. Sensibilité aux attaques de missiles à fragmentation.",
+        "systemes_de_protection_actifs": "Générateur de bouclier énergétique déflecteur 'Aegis'.",
+        "contre_mesures": "Flares thermiques et leurres électromagnétiques pour détourner les missiles.",
+        "avantages_defensifs_specifiques": "Le blindage frontal est extrêmement résistant, idéal pour les engagements de face."
+      }
+    },
+    "section_4": {
+      "titre": "Systèmes électroniques et humains",
+      "systemes_electroniques_humains": {
+        "c4isr": {
+          "capteurs": "Système de détection multi-spectre 'Aura' (radar, infrarouge, optique).",
+          "traitement_de_l_information": "Processeur quantique embarqué pour la gestion des données de combat et de navigation.",
+          "communications": "Transmission par burst 'Quasar' pour des communications sécurisées et rapides."
+        },
+        "guerre_electronique": "Capacité à générer des interférences 'Ghost' pour brouiller les systèmes de ciblage ennemis. Capacité de furtivité passive réduite.",
+        "guerre_cybernetique": "Peut lancer des cyberattaques de base pour perturber les systèmes de communication ennemis.",
+        "personnel_equipement": {
+          "besoins_en_personnel_equipage": "2 personnes : 1 pilote/commandant, 1 officier des systèmes d'armes.",
+          "niveau_d_entrainement_standard": "Élite. Nécessite une formation avancée en pilotage de combat et en gestion des systèmes.",
+          "ergonomie_et_interface": "Cockpit ergonomique, avec interfaces holos et tactiles. Système de pilotage par casque avec affichage tête haute."
+        }
+      }
+    },
+    "section_5": {
+      "titre": "Évaluation opérationnelle et stratégique",
+      "evaluation_operationnelle_strategique": {
+        "couts": {
+          "cout_d_acquisition_production": "Élevé. La production est complexe et nécessite des matériaux rares.",
+          "cout_operationnel_entretien": "Modéré. Les composants sont robustes mais les réparations sont coûteuses.",
+          "empreinte_logistique": "Moyenne. Nécessite des munitions et du carburant spécialisés."
+        },
+        "evaluation_generale": {
+          "synergies": "Fonctionne de manière optimale en formation avec d'autres chasseurs ou pour défendre des vaisseaux capitaux. ",
+          "contres": "Les chasseurs très agiles ou les essaims de drones peuvent être difficiles à engager. Vulnérable aux attaques de missiles à longue portée si les défenses ne sont pas activées.",
+          "vulnerabilites_specifiques": "Flancs et arrière moins blindés que l'avant. Les propulseurs à plasma sont des points faibles si touchés directement.",
+          "fiabilite_potentiel_d_evolution": "Fiabilité élevée. Haut potentiel de modernisation. Les versions ultérieures peuvent intégrer des systèmes d'armement ou de propulsion améliorés.",
+          "historique_operationnel": "A prouvé son efficacité lors des conflits de la Bordure Extérieure, détruisant un grand nombre de vaisseaux ennemis. A remplacé avec succès le chasseur lourd de classe 'Harpy' en 2480.",
+          "evaluation_strategique_generale": "Le Corvus est une unité de pointe, un atout majeur pour la flotte. Il est un symbole de la puissance de la Coalition Stellaire.",
+          "recommandations": "Assigner le Corvus en tant qu'unité de tête des formations de chasseurs. Utiliser en conjonction avec des unités de brouillage pour contrer les missiles ennemis et maximiser son potentiel offensif."
+        }
+      }
+    }
+  }
+}
